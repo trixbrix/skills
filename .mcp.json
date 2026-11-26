@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "trixbrix": { "type": "http", "url": "https://trixbrix.eu/api/mcp" }
+  }
+}

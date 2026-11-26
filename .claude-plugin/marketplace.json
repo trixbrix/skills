@@ -1,0 +1,17 @@
+{
+  "name": "trixbrix",
+  "owner": {
+    "name": "TrixBrix",
+    "url": "https://trixbrix.eu"
+  },
+  "metadata": {
+    "description": "TrixBrix's skills for AI agents: LEGO-compatible train track from a BlueBrick layout to a ready cart."
+  },
+  "plugins": [
+    {
+      "name": "trixbrix",
+      "source": "./",
+      "description": "Turn a BlueBrick train layout into a ready TrixBrix cart: the layout-to-cart skill and the TrixBrix MCP server."
+    }
+  ]
+}
