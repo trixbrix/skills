@@ -36,6 +36,9 @@ finish in the shop.
 
 ## Other questions
 
+- A list instead of a file (an editor that saves no `.bbm`, or parts named in a chat): `carts_create_link` with
+  `items` of `{ "part": "TB CT R56.8", "quantity": 8 }` or `{ "product": 5900, "quantity": 1 }`, or
+  `POST https://trixbrix.eu/api/carts` with the same JSON. The answer's `url` is a cart link for the person.
 - What a part number is sold as: `bluebrick_get_part` / `bluebrick_search_parts`, or
   `GET https://trixbrix.eu/api/bluebrick/parts/TB%202865.8` and `GET https://trixbrix.eu/api/bluebrick/parts?q=R104`.
 - The library itself (for an editor): `GET https://trixbrix.eu/api/bluebrick/library`.
