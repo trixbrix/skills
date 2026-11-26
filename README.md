@@ -1,3 +1,5 @@
+<img src="docs/readme/banner.svg" alt="TrixBrix skills: a BlueBrick layout in, a ready TrixBrix cart out, for Claude, Codex, Cursor and any agent with MCP. Beside it the shop's layout tool on trixbrix.eu showing an oval with two curved switches drawn in colour, and its cart: four products for 74,46 euro." width="100%">
+
 Skills that let an AI agent buy LEGO-compatible train track from [TrixBrix](https://trixbrix.eu) for you. Plan a
 layout in [BlueBrick](https://bluebrick.lswproject.com) with the TrixBrix library, hand the `.bbm` file to your agent,
 and it gives you back one link: the TrixBrix shop with your layout drawn, priced and ready for the cart. There you tick
