@@ -1,15 +1,15 @@
 ---
 name: trixbrix-layout-to-cart
-description: Turn a BlueBrick train layout (.bbm) into a ready TrixBrix cart - the TrixBrix shop's layout tool opened with the layout, plus what it costs. Use when someone has a LEGO-compatible train layout planned in BlueBrick (or any editor with the TrixBrix library) and wants to buy the track, asks what a layout costs at TrixBrix, or which TrixBrix product a BlueBrick part number (like "TB 2865.8") is.
+description: Turn a BlueBrick train layout (.bbm) into a ready Trixbrix cart - the Trixbrix shop's layout tool opened with the layout, plus what it costs. Use when someone has a LEGO-compatible train layout planned in BlueBrick (or any editor with the Trixbrix library) and wants to buy the track, asks what a layout costs at Trixbrix, or which Trixbrix product a BlueBrick part number (like "TB 2865.8") is.
 license: Proprietary
 metadata:
-  author: TrixBrix
+  author: Trixbrix
   homepage: https://trixbrix.eu/api
 ---
 
-# BlueBrick layout to a TrixBrix cart
+# BlueBrick layout to a Trixbrix cart
 
-TrixBrix (trixbrix.eu) makes LEGO-compatible train track. Its shop reads BlueBrick layouts drawn with the TrixBrix
+Trixbrix (trixbrix.eu) makes LEGO-compatible train track. Its shop reads BlueBrick layouts drawn with the Trixbrix
 library for BlueBrick and finds the cheapest cart that builds them. Your job is to hand the person a link; they
 finish in the shop.
 
@@ -28,9 +28,9 @@ finish in the shop.
    the pieces and the LEGO track they already have, see their building instructions, and go on to the cart. Do not
    try to fill a cart yourself - the cart page checks that a person is there.
 3. Tell them what it costs from `quote`: `total` in `currency`, and say plainly what is not in it:
-   - `others` with kind `lego`: LEGO's own track (straights, R40 curves) that TrixBrix does not sell - they need it
+   - `others` with kind `lego`: LEGO's own track (straights, R40 curves) that Trixbrix does not sell - they need it
      from LEGO, or already have it.
-   - `unavailable`: TrixBrix products the layout needs that are not sold right now.
+   - `unavailable`: Trixbrix products the layout needs that are not sold right now.
    - `surplus`: pieces a pack brings beyond the layout (packs can be cheaper even so).
    The link works for 30 days (`expires_at`).
 

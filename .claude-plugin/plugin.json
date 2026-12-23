@@ -1,9 +1,9 @@
 {
   "name": "trixbrix",
   "version": "1.0.0",
-  "description": "Turn a BlueBrick train layout into a ready TrixBrix cart: the layout-to-cart skill and the TrixBrix MCP server.",
+  "description": "Turn a BlueBrick train layout into a ready Trixbrix cart: the layout-to-cart skill and the Trixbrix MCP server.",
   "author": {
-    "name": "TrixBrix",
+    "name": "Trixbrix",
     "url": "https://trixbrix.eu"
   },
   "homepage": "https://trixbrix.eu/api",
