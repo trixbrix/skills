@@ -1,8 +1,8 @@
-<img src="docs/readme/banner.svg" alt="TrixBrix skills: a BlueBrick layout in, a ready TrixBrix cart out, for Claude, Codex, Cursor and any agent with MCP. Beside it the shop's layout tool on trixbrix.eu showing an oval with two curved switches drawn in colour, and its cart: four products for 74,46 euro." width="100%">
+<img src="docs/readme/banner.svg" alt="Trixbrix skills: a BlueBrick layout in, a ready Trixbrix cart out, for Claude, Codex, Cursor and any agent with MCP. Beside it the shop's layout tool on trixbrix.eu showing an oval with two curved switches drawn in colour, and its cart: four products for 74,46 euro." width="100%">
 
-Skills that let an AI agent buy LEGO-compatible train track from [TrixBrix](https://trixbrix.eu) for you. Plan a
-layout in [BlueBrick](https://bluebrick.lswproject.com) with the TrixBrix library, hand the `.bbm` file to your agent,
-and it gives you back one link: the TrixBrix shop with your layout drawn, priced and ready for the cart. There you tick
+Skills that let an AI agent buy LEGO-compatible train track from [Trixbrix](https://trixbrix.eu) for you. Plan a
+layout in [BlueBrick](https://bluebrick.lswproject.com) with the Trixbrix library, hand the `.bbm` file to your agent,
+and it gives you back one link: the Trixbrix shop with your layout drawn, priced and ready for the cart. There you tick
 off the track you already have and check out.
 
 ## Install in Claude Code
@@ -12,8 +12,8 @@ off the track you already have and check out.
 /plugin install trixbrix@trixbrix
 ```
 
-This adds the skill and the TrixBrix MCP server (`https://trixbrix.eu/api/mcp`). Then ask, with your file attached:
-"What does this layout cost at TrixBrix? Give me the link to buy it."
+This adds the skill and the Trixbrix MCP server (`https://trixbrix.eu/api/mcp`). Then ask, with your file attached:
+"What does this layout cost at Trixbrix? Give me the link to buy it."
 
 ## Other agents
 
@@ -36,7 +36,7 @@ This adds the skill and the TrixBrix MCP server (`https://trixbrix.eu/api/mcp`).
 
 ## For editors and developers
 
-- Editors of train layouts can add a "Buy at TrixBrix" button with the same API, and a partner key credits the
+- Editors of train layouts can add a "Buy at Trixbrix" button with the same API, and a partner key credits the
   orders it brings: [trixbrix.eu/api](https://trixbrix.eu/api).
 - The contract: [openapi.json](https://trixbrix.eu/api/openapi.json). Machine-readable list:
   [/.well-known/api-catalog](https://trixbrix.eu/.well-known/api-catalog).

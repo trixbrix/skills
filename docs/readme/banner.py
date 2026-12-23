@@ -5,7 +5,7 @@
 
 The screenshots in shots/ are of the shop's layout tool on trixbrix.eu (English, EUR) with the sample layout sent
 through the API, taken by headless Chromium at twice the size; the logo is the shop's own. Text is drawn as outlines
-of Archivo (OFL, OFL-Archivo.txt), the face TrixBrix's Automat uses, so GitHub shows it without fonts.
+of Archivo (OFL, OFL-Archivo.txt), the face Trixbrix's Automat uses, so GitHub shows it without fonts.
 """
 import base64
 from pathlib import Path
@@ -20,7 +20,7 @@ MEDIUM = font(HERE / "Archivo-Medium.ttf")
 W, H = 1280, 420
 NAVY = "#1e2939"        # the shop's navigation bar
 
-TAGLINE = "A BlueBrick layout in, a ready TrixBrix cart out."
+TAGLINE = "A BlueBrick layout in, a ready Trixbrix cart out."
 AGENTS = "For Claude, Codex, Cursor and any agent with MCP."
 PLAN_CROP = "1580x900+0+180"   # the oval with a margin of board, without the tool's buttons
 
